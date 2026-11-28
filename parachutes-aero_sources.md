@@ -1,8 +1,10 @@
-# L'aérodynamique des parachutes : sources
+# Comment marche un parachute : sources
 
 Vidéo de La ligne de Kármán du dimanche 29 novembre 2026.
 
 
+* Vitesse de chute à plat ventre (environ 200 km/h), voilures à caissons (sept à neuf caissons, aile, pilotage, arrondi) : Britannica, « Skydiving » : https://www.britannica.com/topic/skydiving
+* Les freins, commandes de pilotage d'une aile à caissons : USPA, glossaire : https://uspa.org/SIM/Glossary
 * Comment un parachute rond se stabilise : l'air qui s'échappe d'un côté puis de l'autre, la cheminée au sommet qui amortit l'oscillation : CCNY, « How parachutes work » : https://ditc.ccny.cuny.edu/designTasks/parachute/howParaWork/howParWork2.html
 * Porosité, traînée et stabilité des parachutes : NASA (NTRS) : https://ntrs.nasa.gov/api/citations/20010024158/downloads/20010024158.pdf
 * Voilures, porosité, choc à l'ouverture, voilures à caissons : FAA, Parachute Rigger Handbook (FAA-H-8083-17A) : https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/prh_change1.pdf
