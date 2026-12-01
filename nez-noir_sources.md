@@ -1,0 +1,9 @@
+# Sources : Pourquoi le nez de certains avions est noir (3 décembre 2026, 16 h)
+
+
+* Le radôme : coque qui protège l'antenne radar, faite d'un matériau que les ondes radio traversent ; sur les avions à radar météo, le nez sert de radôme ; la fibre de verre est le matériau le plus courant : https://en.wikipedia.org/wiki/Radome ; IEEE, Radomes : https://technav.ieee.org/topic/radomes/
+* Les ondes radar perdues par réflexion sur la paroi du radôme (le métal les réfléchit, c'est le principe même du radar) : Texas Instruments, radome design : https://ti.com/document-viewer/lit/html/swra705
+* Pluie à grande vitesse, première cause de dégradation des radômes ; protection anti-érosion exigée au-dessus de 250 nœuds (MIL-R-7705) ; revêtements anti-érosion et antistatiques ; particules de carbone ou de graphite qui rendent le revêtement semi-conducteur et évacuent la statique, sans le rendre trop conducteur (sinon les ondes ne passent plus) : Aviation Pros, The Pointy End Finishes First : https://www.aviationpros.com/engines-components/aircraft-airframe-accessories/avionics/article/10372074/the-pointy-end-finishes-first ; revêtement antistatique noir (Laminar X-500) : https://shop.boeing.com/cpd/bdi_8b6a%3D0g
+* La statique qui se décharge en étincelles et brouille la radio : Aviation Pros (même article)
+* Trop de couches de peinture dégradent le radar ; épaisseur à respecter ; bandes parafoudre qui conduisent la statique et la foudre vers la structure : Aviation Pros, What you should know about radomes : https://www.aviationpros.com/article/10389057/what-you-should-know-about-radomes ; Aviation Week, Know Your Radome, part 2 : https://aviationweek.com/business-aviation/safety-ops-regulation/know-your-radome-important-structure-part-2
+* Radar météo à l'avant des avions de ligne, qui repère les orages : https://en.wikipedia.org/wiki/Weather_radar
