@@ -1,0 +1,14 @@
+# L'avion qui fait du surplace : le F-35B (lundi 7 décembre 2026, 16 h)
+
+## Sources
+
+* Rolls-Royce, LiftSystem (soufflante de 50 pouces à deux étages contrarotatifs, plus de 20 000 lbf de poussée froide, soit environ 9 t ; arbre de transmission jusqu'à 29 000 ch ; tuyère pivotante à trois paliers, 95° en 2,5 s, 18 000 lbf, soit environ 8 t ; tuyères de roulis, 1 950 lbf chacune ; environ 40 000 lb au total) : https://www.rolls-royce.com/products-and-services/defence/aerospace/combat-jets/rolls-royce-liftsystem.aspx et la fiche technique https://www.mylearning.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/defence/VCOMB-4202-Rolls-Royce-LiftSystem-datasheet.pdf
+* Rolls-Royce LiftSystem, Wikipédia (en) (arbre entraîné par la turbine basse pression, embrayage ; trappes au-dessus de la soufflante ; roulis par les tuyères de roulis alimentées par l'air du flux secondaire ; tangage par le partage de poussée entre l'avant et l'arrière) : https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem
+* Pratt & Whitney, fiche du F135 STOVL (poussée intermédiaire, sans postcombustion, classe 27 000 lbf, environ 12 t ; vol stationnaire classe 40 650 lbf, environ 18 t ; maximale 41 000 lbf) : https://filecache.mediaroom.com/mr5mr_prattwhitney/181857/download/F135-STOVL-Product-Card-2020.PDF
+* Lockheed Martin, mise en conversion au banc d'essai (toutes les trappes du système s'ouvrent, l'embrayage s'engage, la soufflante tourne) : https://news.lockheedmartin.com/2008-05-29-Lockheed-Martin-F-35B-Succeeds-in-STOVL-Propulsion-Ground-Test?asPDF=1
+* Space.com, From Supersonic to Hover: How the F-35 Flies (soufflante environ 20 000 lbf, tuyère arrière jusqu'à environ 18 000 lbf, poussée des tuyères de roulis réglée par le calculateur) : https://www.space.com/4778-supersonic-hover-35-flies.html
+* Ingenia (Royal Academy of Engineering), A Flexible Jet Fighter (soufflante entraînée mécaniquement, gains de performance et d'efficacité) : https://ingenia.org.uk/articles/a-flexible-jet-fighter/
+* Masse à vide du F-35B, 32 300 lb, environ 14,7 t : https://www.airforce-technology.com/?p=1718 et Lockheed Martin, fiche du F-35B (court décollage et atterrissage vertical, STOVL) : https://sustainability.lockheedmartin.com/content/dam/lockheed-martin/aero/f35/documents/fg15-1280_002_f-35b_pc.pdf
+* Royal Air Force, le F-35B Lightning (STOVL, porte-avions de la classe Queen Elizabeth et terrains courts ; masse maximale au décollage d'environ 60 000 lb, 27 216 kg) : https://www.raf.mod.uk/aircraft/lightning/
+* Lockheed Martin, F-35 Fast Facts (F-35B : masse maximale classe 60 000 lb ; carburant interne 6 125 kg) : https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/documents/F-35/FastFacts%20_June_2020.pdf
+* Le drone à quatre hélices, piloté en faisant varier la vitesse de chaque hélice : https://en.wikipedia.org/wiki/Quadcopter
