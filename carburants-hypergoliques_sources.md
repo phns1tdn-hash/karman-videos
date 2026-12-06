@@ -1,0 +1,14 @@
+# Sources : Les hypergoliques, le moteur d'Apollo sans allumeur (Carburants 4)
+
+
+* Moteur de remontée du module lunaire (Ascent Propulsion System) : Aerozine 50 (hydrazine et UDMH) et tétroxyde d'azote (N₂O₄), hypergoliques, alimentés sous pression d'hélium, poussée fixe de 3 500 lbf (16 kN), non orientable, impulsion spécifique d'environ 311 s dans le vide : https://en.wikipedia.org/wiki/Ascent_propulsion_system ; NASA, LM-9 Main Propulsion (Apollo Lunar Surface Journal) : https://www.nasa.gov/wp-content/uploads/static/history/alsj/lm09_main_propulsion_ppmp1-22.pdf
+* Un seul moteur, pas de moteur de secours pour quitter la Lune, la fiabilité par la simplicité ; huit vannes à boisseau, seules pièces mobiles du moteur : NASA NTRS 20100027321 (Rocketdyne, moteur de remontée lunaire) : https://ntrs.nasa.gov/citations/20100027321
+* Ergols hypergoliques : s'enflamment au contact, sans source d'allumage séparée ; stockables, liquides aux conditions ordinaires, rallumages fiables ; très toxiques ou corrosifs ; MMH et N₂O₄ dans les moteurs Draco de Dragon : https://en.wikipedia.org/wiki/Hypergolic_propellant
+* Délai d'allumage des hypergoliques classiques : de 1 à 5 millisecondes ; liquides à température ambiante, adaptés aux missions de plusieurs années : TU Delft, « Ignition Delay Times of Conventional and Green Hypergolic Propellants at Ambient Conditions » : https://repository.tudelft.nl/record/uuid:52830a38-6c31-4a27-b6eb-14a3043b9977 ; MDPI Applied Sciences 15 (20), 11165 : https://www.mdpi.com/2076-3417/15/20/11165
+* Apollo 17 : 75 heures sur la Lune, record des missions Apollo : NASA, Apollo 17 mission details : https://www.nasa.gov/missions/apollo/apollo-17-mission-details/
+* Hydrogène liquide : ébullition vers −253 °C, il s'évapore s'il n'est pas refroidi en permanence : https://en.wikipedia.org/wiki/Liquid_hydrogen
+* Toxicité : hydrazine et tétroxyde d'azote très toxiques et corrosifs (PBS NewsHour) : https://www.pbs.org/newshour/science/rocket-explosion-releases-toxic-fuel-cloud
+* Combinaison étanche SCAPE (Self-Contained Atmospheric Protective Ensemble) pour charger l'hydrogène et le N₂O₄, avec son unité d'air autonome (air liquide) : NASA Kennedy, Propellants and Life Support Branch : https://www.nasa.gov/centers-and-facilities/kennedy/propellants-life-support-branch-fuels-nasa-missions/ ; NASA NTRS 19790012261 : https://ntrs.nasa.gov/citations/19790012261 ; NASA NTRS 20040088695 : https://ntrs.nasa.gov/citations/20040088695
+* N₂O₄ en équilibre avec le dioxyde d'azote, gaz brun-rouge ; ébullition vers 21 °C : https://en.wikipedia.org/wiki/Dinitrogen_tetroxide
+* Draco (Dragon) : monométhylhydrazine et tétroxyde d'azote, 16 moteurs de contrôle d'attitude ; ergols stockables, allumables des mois après le lancement : https://en.wikipedia.org/wiki/SpaceX_Draco
+* Satellites : MMH et MON, couple bipropergol stockable de référence : MDPI Applied Sciences 15 (20), 11165 (ci-dessus)
