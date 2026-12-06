@@ -10,5 +10,6 @@
 * Toxicité : hydrazine et tétroxyde d'azote très toxiques et corrosifs (PBS NewsHour) : https://www.pbs.org/newshour/science/rocket-explosion-releases-toxic-fuel-cloud
 * Combinaison étanche SCAPE (Self-Contained Atmospheric Protective Ensemble) pour charger l'hydrogène et le N₂O₄, avec son unité d'air autonome (air liquide) : NASA Kennedy, Propellants and Life Support Branch : https://www.nasa.gov/centers-and-facilities/kennedy/propellants-life-support-branch-fuels-nasa-missions/ ; NASA NTRS 19790012261 : https://ntrs.nasa.gov/citations/19790012261 ; NASA NTRS 20040088695 : https://ntrs.nasa.gov/citations/20040088695
 * N₂O₄ en équilibre avec le dioxyde d'azote, gaz brun-rouge ; ébullition vers 21 °C : https://en.wikipedia.org/wiki/Dinitrogen_tetroxide
+* Hydrogène et oxygène : environ 452 s dans le vide pour le RS-25 (contre environ 311 s pour le moteur de remontée, soit environ 30 % de moins) : https://en.wikipedia.org/wiki/RS-25
 * Draco (Dragon) : monométhylhydrazine et tétroxyde d'azote, 16 moteurs de contrôle d'attitude ; ergols stockables, allumables des mois après le lancement : https://en.wikipedia.org/wiki/SpaceX_Draco
 * Satellites : MMH et MON, couple bipropergol stockable de référence : MDPI Applied Sciences 15 (20), 11165 (ci-dessus)
