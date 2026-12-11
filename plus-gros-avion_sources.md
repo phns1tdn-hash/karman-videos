@@ -1,5 +1,4 @@
-# Sources : le plus gros avion du monde
-
+# Le plus gros avion du monde : sources
 
 - [Stratolaunch : Roc](https://stratolaunch.com/vehicles/roc) : envergure de 385 ft (117 m), la plus grande de tous les avions.
 - [Wikipedia : Scaled Composites Stratolaunch](https://en.wikipedia.org/wiki/Scaled_Composites_Stratolaunch) : deux fuselages, six PW4056, équipage dans le fuselage de droite, cockpit de gauche inoccupé, charge sous l'aile centrale.
@@ -11,3 +10,5 @@
 - [Futura Sciences : Le plus gros avion au monde a été détruit](https://www.futura-sciences.com/tech/actualites/guerre-futur-plus-gros-avion-monde-ete-detruit-russie-97024/) : envergure de 88,4 m de l'An-225.
 - [Flightglobal : Stratolaunch completes first powered flight of hypersonic test vehicle](https://flightglobal.com/fixed-wing/stratolaunch-completes-first-powered-flight-of-hypersonic-test-vehicle/157322.article) : premier vol propulsé du Talon-A largué par le Roc, mars 2024.
 - [AIAA : Stratolaunch reusable hypersonic vehicle exceeds Mach 5 in two test flights](https://aiaa.org/2025/05/06/stratolaunch-reusable-hypersonic-vehicle-exceeds-mach-5-in-two-test-flights/) : Talon-A2 au-dessus de Mach 5, largué au-dessus du Pacifique (décembre 2024, mars 2025).
+- [Ursa Major : Hadley engine flies for the first time](https://www.ursamajor.com/media/press-release/ursa-major-hadley-engine-flies-for-the-first-time) : le moteur Hadley propulse le Talon-A, premier vol le 9 mars 2024 au-dessus du Pacifique (flamme de kérosène à l'image).
+- [Wikipedia : Hadley engine](https://en.wikipedia.org/wiki/Hadley_engine) : moteur à oxygène liquide et kérosène.
