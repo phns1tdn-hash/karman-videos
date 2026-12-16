@@ -1,0 +1,9 @@
+# Le plein d'un A380 : sources
+
+* Capacité de 320 000 litres, masses de l'A380 : [Airbus, A380 Facts and Figures (janvier 2022)](https://www.airbus.com/sites/g/files/jlcbta136/files/2022-01/EN-Airbus-A380-Facts-and-Figures-January-2022.pdf)
+* Plein complet en environ une heure avec quatre tuyaux, deux raccords par aile : manuel de formation Airbus A380, ATA 28 Fuel ([copie](https://www.scribd.com/doc/96814049/a380-level-i-Ata-28-Fuel)) ; [Energy Intelligence](https://www.energyintel.com/0000017b-a7a7-de4c-a17b-e7e7ec1a0000)
+* Réseau hydrant et camion sans citerne (dispenser) : brevets US [8511351](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8511351) et [4886282](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4886282)
+* Câble de liaison avant le tuyau, plein avec passagers à bord : [Airbus Safety First, Safe aircraft refuelling](https://safetyfirst.airbus.com/safe-aircraft-refuelling/amp) ; [Airbus, poster « Bond the aircraft »](https://d10x.airbus.com/wp-content/uploads/2025/10/Airbus-D10X-Poster-Bond-the-aircraft-during-fuel.pdf) ; [SKYbrary, Refuelling with passengers on board](https://skybrary.aero/articles/refuelling-passengers-board)
+* Réservoirs de l'A380 (ailes et réservoir de trim) : [migflug](https://migflug.com/afterburner/airliner-fuel-tanks-wings-centre-tank-trim-tank/)
+* Le carburant dans l'aile soulage la flexion : [LibreTexts, Wing and tail loads](https://eng.libretexts.org/Bookshelves/Aerospace_Engineering/Fundamentals_of_Aerospace_Engineering_(Arnedo)/04%3A_Aircraft_structures/4.03%3A_Loads/4.3.02%3A_Wing_and_tail_loads) ; [airplaneacademy](https://airplaneacademy.com/this-is-why-fuel-tanks-are-located-in-aircraft-wings/)
+* Calculs : 320 000 L / 50 L = 6 400 pleins ; 320 000 L × 0,78 à 0,84 kg/L (Jet A-1) ≈ 250 à 270 t.
