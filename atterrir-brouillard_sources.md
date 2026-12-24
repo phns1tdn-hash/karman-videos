@@ -1,0 +1,14 @@
+# Atterrir dans le brouillard
+
+La ligne de Kármán, jeudi 24 décembre 2026 (16 h).
+
+## Sources
+
+* Minimums européens CAT III : 75 m de portée visuelle de piste avec un atterrissage et un roulage « fail-operational », hauteur de décision sous 50 ft ou sans hauteur de décision : EASA, règles des opérations aériennes, SPA.LVO.100 et ses AMC : https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?page=45 ; copie de l'AMC par la CAA britannique : https://regulatorylibrary.caa.co.uk/965-2012/Content/Replace%20AMC%20Decision%20XX/AMC5%20SPA%20LVO%20100%20Low%20visibility.htm
+* Catégories ILS aux États-Unis (CAT IIIb : sans hauteur de décision ou sous 50 ft, RVR entre 150 et 700 ft) : FAA : https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/lsg/rvr
+* Fonctionnement de l'ILS (localizer gauche-droite, alignement de descente d'environ 3°, deux tonalités de 90 et 150 Hz) : https://en.wikipedia.org/wiki/Glide_path ; normes FAA, 14 CFR 171.259 : https://www.law.cornell.edu/cfr/text/14/171.259
+* Zones critiques et sensibles de l'ILS, protégées par brouillard (un avion ou un véhicule déforme le signal) : EUROCONTROL : https://ext.eurocontrol.int/aixm_confluence/display/DNOTAM/%5BLVP.IOP%5D+Low+Visibility+Procedures+in+operation ; SKYbrary, procédures de faible visibilité : https://skybrary.aero/articles/low-visibility-procedures-lvp ; Flight Safety Foundation : https://flightsafety.org/asw-article/crossed-signals/ ; CAA britannique, cadence réduite des mouvements : https://assets.publishing.service.gov.uk/media/69cb8c5f2c5db1b1db67e9fa/RA3274_Issue_6.pdf
+* Atterrissage automatique, radioaltimètre et arrondi, deux pilotes automatiques au moins en « fail-operational » : SKYbrary : https://www.skybrary.aero/index.php/Autoland ; Airbus Safety First : https://safetyfirst.airbus.com/app/themes/mh_newsdesk/documents/archives/automatic-landings-in-daily-operation.pdf
+* Hauteur d'alerte : une panne sous cette hauteur est ignorée et l'approche continue ; après une première panne le système passe en « fail-passive » : EASA, CS-AWO : https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-all-weather-operations-cs?page=42 et https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-all-weather-operations-cs?page=38
+* Trois pilotes automatiques sur le Boeing 777 (LAND 3, LAND 2) : FAA, consigne de navigabilité de 2004 : https://www.govinfo.gov/content/pkg/FR-2004-02-26/html/04-4258.htm ; FAA AC 120-28 (trois pilotes automatiques comme montage admis) : https://rosap.ntl.bts.gov/view/dot/69938/dot_69938_DS1.pdf
+* Longueur de l'A380, 72,7 m : Airbus, faits et chiffres de l'A380 : https://www.airbus.com/sites/g/files/jlcbta136/files/2022-01/EN-Airbus-A380-Facts-and-Figures-January-2022.pdf
