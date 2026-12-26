@@ -1,0 +1,14 @@
+# Le kérosène qui ne gèle pas à 11 000 m : les sources
+
+Vidéo de La ligne de Kármán du samedi 26 décembre 2026.
+
+## Sources
+
+* Point de congélation du kérosène d'aviation : Jet A-1 −47 °C au plus, Jet A −40 °C au plus (ASTM D1655, DEF STAN 91-091) : ExxonMobil, fiche Jet Fuel : https://www.mobil.com/en-us/commercial-fuel/pds/gl-xx-jetfuel-series ; Shell, les carburants d'aviation civile : https://www.shell.com/business-customers/aviation/aviation-fuel/civil-jet-fuel-grades.html
+* Le point de congélation se mesure en réchauffant : c'est la température où les derniers cristaux de cire disparaissent (méthode ASTM D2386) ; les composants qui gèlent le plus haut cristallisent les premiers : NASA, étude du point de congélation des carburants : https://ntrs.nasa.gov/api/citations/19800005013/downloads/19800005013.pdf ; PMC, étude sur les carburants d'aviation : https://pmc.ncbi.nlm.nih.gov/articles/PMC9590421/
+* Atmosphère standard : −56,5 °C à 11 000 m : NASA, modèle de l'atmosphère : https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-model-metric ; Université de Cambridge : https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/statics/node11.html
+* A350-900ULR de Singapore Airlines, Singapour New York sans escale, environ 15 300 km, de 17 h 52 à 18 h 45 selon le sens : Singapore Airlines : https://www.singaporeair.com/en_UK/at/corporate/newsroom/press-release/2018/October-December/ne3418-181012/ ; Flightradar24 : https://www.flightradar24.com/blog/flight-tracking-news/special-event/singapore-airlines-relaunches-the-worlds-longest-flight-with-the-airbus-a350ulr/
+* Température d'arrêt (l'air freiné se réchauffe) : Tt = T (1 + 0,2 M²) ; à Mach 0,85 et −56,5 °C, environ +31 °C : NASA Glenn : https://www.grc.nasa.gov/www/BGH/stagtmp.html
+* Carburant froid en croisière : le carburant des ailes tend vers la température de la couche limite, un peu sous la TAT ; marge d'au moins 3 °C au-dessus du point de congélation (Boeing) ; accélérer (+0,01 Mach ≈ +0,5 à 0,7 °C) ou descendre : Aviation Week, « Factors That Lead To Fuel Freezing » : https://aviationweek.com/business-aviation/safety-ops-regulation/factors-lead-fuel-freezing-part-2 ; FAA, opérations sur les routes polaires : https://www.faa.gov/sites/faa.gov/files/2022-11/Polar_Route_Operations.pdf
+* Échangeur huile carburant : l'huile du moteur réchauffe le carburant pour que la glace de l'eau qu'il contient n'atteigne pas le filtre : FAA, Lessons Learned, Boeing 777 G-YMMM : https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-YMMM
+* Ordre des réservoirs (annonce) : beaucoup de gros porteurs vident le réservoir central d'abord, le carburant des ailes soulage la flexion : HAW Hamburg, notes ATA 28 : https://www.fzt.haw-hamburg.de/pers/Scholz/materialFS/FS-Notes-ATA28.pdf
